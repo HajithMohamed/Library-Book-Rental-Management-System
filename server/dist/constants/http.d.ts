@@ -1,0 +1,11 @@
+export declare const OK = 200;
+export declare const CREATED = 201;
+export declare const BAD_REQUEST = 400;
+export declare const UNAUTHERIZED = 401;
+export declare const FORBIDDEN = 403;
+export declare const NOT_FOUND = 404;
+export declare const CONFLICT = 409;
+export declare const UNPROCESSABLE_CONTANT = 422;
+export declare const TOO_MANY_REQUEST = 429;
+export declare const INTERNAL_SERVER_ERROR = 500;
+//# sourceMappingURL=http.d.ts.map

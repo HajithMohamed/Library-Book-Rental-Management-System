@@ -9,3 +9,4 @@ const getEnv = (key:string, dataValuse?: string):string=>{
 }
 
 export const MONGO_URI = getEnv("MONGO_URI")
+export const PORT = process.env.PORT

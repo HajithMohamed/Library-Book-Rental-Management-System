@@ -1,0 +1,2 @@
+export declare const registerHandler: (req: import("express").Request, res: import("express").Response, next: import("express").NextFunction) => Promise<any>;
+//# sourceMappingURL=auth.controller.d.ts.map

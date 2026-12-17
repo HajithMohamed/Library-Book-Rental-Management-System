@@ -1,11 +1,12 @@
 import mongoose from "mongoose";
+import { MONGO_URI } from "../constants/env.js";
 const connectToDb = async () => {
     try {
         await mongoose.connect(MONGO_URI);
         console.log("Database conncted successfully");
     }
     catch (error) {
-        console.log('Could not connect to t database', error);
+        console.log('Could not connect to database', error);
         process.exit(1);
     }
 };
