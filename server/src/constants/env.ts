@@ -10,3 +10,4 @@ const getEnv = (key:string, dataValuse?: string):string=>{
 
 export const MONGO_URI = getEnv("MONGO_URI")
 export const PORT = process.env.PORT
+export const JWT_Secret = process.env.JWT_SECRET
